@@ -53,7 +53,7 @@ O arquivo será fornecido em `.csv`.
    * Construa pelo menos uma aplicação concreta. Alguns caminhos possíveis:
 
      * uma forma de prever o comportamento de um aluno novo a partir dos hábitos dele;
-     * um app interativo (ex.: Streamlit) em que seja possível simular cenários;
+     * um app interativo em que seja possível simular cenários;
      * uma segmentação de alunos que oriente algum tipo de ação;
      * qualquer outra ideia sua.
    * Explique a escolha: que decisão essa aplicação apoia e quem a usaria.
